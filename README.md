@@ -34,8 +34,6 @@ Objetivos Específicos -
 
   2. REFERENCIAL TEÓRICO
 
-  Este capítulo apresenta a base científica necessária para sustentar a investigação, focando em artigos e livros consagrados da área.  
-
   2.1 Engenharia de Dados e Processos de ETL -
   
   A Engenharia de Dados é o pilar que sustenta a disponibilização de dados qualificados para a análise. Segundo Reis e Housley (2022), o ciclo de vida dos dados envolve a ingestão, transformação e orquestração. O processo de ETL (Extract, Transform, Load) permite que dados brutos sejam convertidos em informações úteis, reduzindo a ineficiência operacional causada por processos manuais.  
